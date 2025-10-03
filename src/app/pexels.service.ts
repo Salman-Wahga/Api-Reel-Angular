@@ -66,6 +66,11 @@ export class PexelsService {
 //     }
 //   });
 // }
+// searchVideos(): Observable<any> {
+//   return this.http.get<{ videosUrls: { Videourl: string }[] }>(
+//     'https://nodeappjs.appsqueezechatbot.site/get-url'
+//   );
+// }
 
 searchVideos(): Observable<any> {
     return this.http.get<{ success: boolean; count: number; videos: any[] }>(

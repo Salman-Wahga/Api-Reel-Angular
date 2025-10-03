@@ -127,26 +127,7 @@ private handleWheel = (event: WheelEvent) => {
     this.isMouseDown = false;
   };
 
-// loadReels(): void {
-//   this.pexelsService.searchVideos('abstract').subscribe((res) => {
-//     const videos = res.videos
-//       .filter((v: any) => v.height > v.width)
-//       .map((v: any) => ({
-//         videoUrl: this.getVideoUrl(v),
-//         userAvatar:
-//           v.user?.image || 'https://ui-avatars.com/api/?name=User&background=random',
-//         username: v.user?.name || 'Unknown',
-//         isVerified: false,
-//         description: v.url,
-//         musicTitle: 'Unknown Track',
-//         likes: Math.floor(Math.random() * 1000),
-//         comments: Math.floor(Math.random() * 500),
-//       }));
 
-//     this.allVideos = videos;
-//     this.reels = this.allVideos.slice(0, this.batchSize);
-//   });
-// }
 loadReels(): void {
   this.pexelsService.searchVideos().subscribe((res) => {
     const videos = res.videos.map((v: any) => ({

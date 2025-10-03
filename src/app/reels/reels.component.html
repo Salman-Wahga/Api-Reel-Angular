@@ -1,4 +1,4 @@
-<div class="wrapper" >
+<!-- <div class="wrapper" >
   <div #reelContainer *ngFor="let reel of reels; let i = index" [class.active]="i === currentIndex" class="reel-container">
 
     <video #videoPlayer class="reel-video" [src]="reel.videoUrl" loop muted autoplay (click)="togglePlayPause(i)"></video>
@@ -6,6 +6,43 @@
     <div class="side-actions">
       <button class="action-btn">❤️<br>{{ reel.likes }}</button>
       <button class="action-btn">💬<br>{{ reel.comments }}</button>
+    </div>
+
+    <div class="reel-overlay">
+      <div class="user-info">
+        <img [src]="reel.userAvatar" alt="Avatar" class="avatar" />
+        <div class="user-name">
+          {{ reel.username }}
+          <span *ngIf="reel.isVerified" class="verified-badge">✔</span>
+        </div>
+        <button class="follow-btn">Follow</button>
+      </div>
+
+      <div class="reel-description">{{ reel.description }}</div>
+      <div class="music-info">🎵 {{ reel.musicTitle }}</div>
+    </div>
+  </div>
+</div> -->
+<div class="wrapper">
+  <div
+    #reelContainer
+    *ngFor="let reel of reels; let i = index"
+    [class.active]="i === currentIndex"
+    class="reel-container"
+  >
+    <video
+      #videoPlayer
+      class="reel-video"
+      [src]="reel.videoUrl"
+      loop
+      muted
+      autoplay
+      (click)="togglePlayPause(i)"
+    ></video>
+
+    <div class="side-actions">
+      <button class="action-btn">❤️<br />{{ reel.likes }}</button>
+      <button class="action-btn">💬<br />{{ reel.comments }}</button>
     </div>
 
     <div class="reel-overlay">
